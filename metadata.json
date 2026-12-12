@@ -1,0 +1,6 @@
+{
+  "name": "Titan AI Pro",
+  "description": "TITAN AI TRADING PRO — Institutional multi-timeframe market analysis, live candlestick charting, AI signal scanner, and Pocket Option market discovery platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
